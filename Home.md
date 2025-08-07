@@ -11,10 +11,10 @@
 - [Tags, elements, and attributes](https://github.com/rkb-sdet/WebDev/wiki/_new#-html-tags-elements-and-attributes)
 
 ### 📌 [2. Basic HTML Elements](https://github.com/rkb-sdet/WebDev/wiki/HTML#-2-basic-html-elements)
-- [Headings](https://github.com/rkb-sdet/WebDev/blob/main/HTML/002_BasicHTMLElements/Headings.html) (`<h1>` to `<h6>`)
-- [Paragraphs](https://github.com/rkb-sdet/WebDev/blob/main/HTML/002_BasicHTMLElements/Paragraph.html) (`<p>`)
-- [Line breaks](https://github.com/rkb-sdet/WebDev/blob/main/HTML/002_BasicHTMLElements/breakline.html) and [horizontal lines](https://github.com/rkb-sdet/WebDev/blob/main/HTML/002_BasicHTMLElements/horizontalLine.html) (`<br>`, `<hr>`)
-- [Comments](https://github.com/rkb-sdet/WebDev/blob/main/HTML/002_BasicHTMLElements/comments.html) (`<!-- -->`)
+- [Headings](https://github.com/rkb-sdet/WebDev/wiki/HTML#%EF%B8%8F-headings-h1-to-h6) (`<h1>` to `<h6>`)
+- [Paragraphs](https://github.com/rkb-sdet/WebDev/wiki/HTML#-paragraphs-p) (`<p>`)
+- [Line breaks](https://github.com/rkb-sdet/WebDev/wiki/HTML#-line-breaks-br-and-horizontal-lines-hr) and [horizontal lines](https://github.com/rkb-sdet/WebDev/wiki/HTML#-line-breaks-br-and-horizontal-lines-hr) (`<br>`, `<hr>`)
+- [Comments](https://github.com/rkb-sdet/WebDev/wiki/HTML#-comments------) (`<!-- -->`)
 
 ### 📌 3. Text Formatting
 - Bold, italic, underline (`<b>`, `<i>`, `<u>`)
