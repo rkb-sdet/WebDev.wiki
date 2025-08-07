@@ -7,7 +7,7 @@
 
 ### 📌 [1. Introduction to HTML](https://github.com/rkb-sdet/WebDev/wiki/_new#-1-introduction-to-html)
 - [What is HTML?](https://github.com/rkb-sdet/WebDev/wiki/_new#-what-is-html)
-- [Structure of an HTML document](https://github.com/rkb-sdet/WebDev/wiki/_new#-structure-of-an-html-document)
+- [Structure of an HTML document](https://github.com/rkb-sdet/WebDev/wiki/HTML#-structure-of-an-html-document)
 - [Tags, elements, and attributes](https://github.com/rkb-sdet/WebDev/wiki/_new#-html-tags-elements-and-attributes)
 
 ### 📌 [2. Basic HTML Elements](https://github.com/rkb-sdet/WebDev/wiki/HTML#-2-basic-html-elements)
