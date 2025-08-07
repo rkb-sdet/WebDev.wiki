@@ -157,17 +157,87 @@ When to use a framework
 * Browser DevTools
 * Common CSS mistakes
 
+---
 
 
+## JavaScript Learning Roadmap
+#### 1. Introduction to JavaScript
+* What is JavaScript?
+* Where does JavaScript run?
+* JavaScript in the browser vs Node.js
+* First script in HTML
 
+#### 2. Variables and Data Types
+* var, let, const
+* Strings, numbers, booleans
+* Arrays and objects
 
+#### 3. Operators and Expressions
+* Arithmetic, assignment, comparison
+* Logical operators
+* Ternary operator
 
+#### 4. Control Structures
+* if, else, else if
+* switch
+* Truthy/falsy values
 
+#### 5. Loops
+* for, while, do...while
+* for...of, for...in
+* Loop control: break, continue
 
+#### 6. Functions
+* Function declaration & expression
+* Parameters & return values
+* Arrow functions
 
+#### 7. DOM Manipulation
+* Selecting elements (getElementById, querySelector)
+* Modifying content and styles
+* Adding/removing elements
 
+#### 8. Events and Event Handling
+* onclick, addEventListener
+* Event object
+* Common events: click, input, submit, etc.
 
+#### 9. Arrays and Objects in Depth
+* Array methods: map, filter, reduce, forEach
+* Object methods & destructuring
 
-## JAVA-SCRIPT
+#### 10. JavaScript Timing
+* setTimeout, setInterval
+* Simple timers and loaders
+
+#### 11. Form Validation
+* Basic client-side form validation
+* Prevent default submission
+
+#### 12. ES6+ Features
+* Template literals
+* Spread/rest operators
+* Destructuring
+* Modules
+
+#### 13. Error Handling
+* try, catch, finally
+* Custom errors
+* throw
+
+#### 14. Local Storage & Session Storage
+* Storing, retrieving, and removing data
+* JSON parsing/stringifying
+
+#### 15. Fetch API and Promises
+* Fetch data from APIs
+* Promises and .then()/.catch()
+* Async/await syntax
+
+#### 16. DOM Projects
+* Counter
+* To-do List
+* Theme Switcher
+
 ## TYPE-SCRIPT
 ## REACT JS
