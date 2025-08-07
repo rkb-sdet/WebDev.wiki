@@ -5,16 +5,16 @@
 ## HTML
 ---
 
-### 📌 1. Introduction to HTML
-- What is HTML?
-- Structure of an HTML document
-- Tags, elements, and attributes
+### 📌 [1. Introduction to HTML](https://github.com/rkb-sdet/WebDev/wiki/_new#-1-introduction-to-html)
+- [What is HTML?](https://github.com/rkb-sdet/WebDev/wiki/_new#-what-is-html)
+- [Structure of an HTML document](https://github.com/rkb-sdet/WebDev/wiki/_new#-structure-of-an-html-document)
+- [Tags, elements, and attributes](https://github.com/rkb-sdet/WebDev/wiki/_new#-html-tags-elements-and-attributes)
 
-### 📌 2. Basic HTML Elements
-- Headings (`<h1>` to `<h6>`)
-- Paragraphs (`<p>`)
-- Line breaks and horizontal lines (`<br>`, `<hr>`)
-- Comments (`<!-- -->`)
+### 📌 [2. Basic HTML Elements](https://github.com/rkb-sdet/WebDev/wiki/HTML#-2-basic-html-elements)
+- [Headings](https://github.com/rkb-sdet/WebDev/blob/main/HTML/002_BasicHTMLElements/Headings.html) (`<h1>` to `<h6>`)
+- [Paragraphs](https://github.com/rkb-sdet/WebDev/blob/main/HTML/002_BasicHTMLElements/Paragraph.html) (`<p>`)
+- [Line breaks](https://github.com/rkb-sdet/WebDev/blob/main/HTML/002_BasicHTMLElements/breakline.html) and [horizontal lines](https://github.com/rkb-sdet/WebDev/blob/main/HTML/002_BasicHTMLElements/horizontalLine.html) (`<br>`, `<hr>`)
+- [Comments](https://github.com/rkb-sdet/WebDev/blob/main/HTML/002_BasicHTMLElements/comments.html) (`<!-- -->`)
 
 ### 📌 3. Text Formatting
 - Bold, italic, underline (`<b>`, `<i>`, `<u>`)
